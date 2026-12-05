@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="260" height="40" viewBox="0 0 260 40">
+  <circle cx="18" cy="20" r="15" fill="#4B3BA8"/>
+  <rect x="10" y="21" width="4" height="8" rx="1.5" fill="#FFFFFF"/>
+  <rect x="16" y="16" width="4" height="13" rx="1.5" fill="#FFFFFF"/>
+  <rect x="22" y="11" width="4" height="18" rx="1.5" fill="#FFFFFF"/>
+  <circle cx="30" cy="8" r="3" fill="#FF7FA8"/>
+  <text x="40" y="27" font-family="Calibri, Carlito, 'Segoe UI', Arial, sans-serif" font-size="19" font-weight="700" fill="#2D2A4A">BusinessDecision<tspan fill="#7C6CF0">AI</tspan></text>
+</svg>

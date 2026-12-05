@@ -1,0 +1,11 @@
+pandas>=2.2
+numpy>=1.26
+scikit-learn>=1.5
+langgraph>=1.0
+openai>=1.40
+streamlit>=1.50
+plotly>=5.20
+matplotlib>=3.8
+markdown>=3.5
+python-dotenv>=1.0
+pytest>=8.0
